@@ -45,7 +45,7 @@ Defaults: snow from November 1, fishing from May 1.
 ## Reading the screen
 
 - **Snow ranges** run from the lower to the higher of the NWS and Open-Meteo forecasts.
-  A single number means only one source was available. The first day's bar covers what is left of today.
+  A single number means they agree, or only one was available. The first day's bar covers what is left of today.
 - **24 h** on the snow screen is the change in depth, not new snowfall: snow settles.
 - **Temperatures** come from the named SNOTEL station near the resort, not the resort itself.
 - **Black tags** need attention: `OLD` (reading is stale), `FORECAST` (the gauge is over
