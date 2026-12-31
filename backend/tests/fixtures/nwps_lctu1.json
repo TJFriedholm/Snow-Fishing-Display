@@ -1,0 +1,554 @@
+{
+ "observed": {
+  "pedts": "QRIRR",
+  "issuedTime": "2026-12-31T15:00:00Z",
+  "wfo": "SLC",
+  "timeZone": "MST7MDT",
+  "primaryName": "River Discharge",
+  "primaryUnits": "kcfs",
+  "secondaryName": "Stage",
+  "secondaryUnits": "ft",
+  "data": [
+   {
+    "validTime": "2026-12-30T12:00:00Z",
+    "generatedTime": "2026-12-30T17:39:19Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T12:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T13:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T13:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T14:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T14:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T15:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T15:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T16:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T16:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T17:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T17:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T18:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T18:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T19:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T19:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T20:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T20:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T21:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T21:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T22:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T22:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T23:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-30T23:59:00Z",
+    "generatedTime": "2026-12-30T23:39:17Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T00:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T01:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T02:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T03:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T04:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T05:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T06:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T07:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T08:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T09:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T10:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T11:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T12:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T13:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T14:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   },
+   {
+    "validTime": "2026-12-31T15:00:00Z",
+    "generatedTime": "2026-12-31T15:39:18Z",
+    "primary": -9999,
+    "secondary": -999
+   }
+  ]
+ },
+ "forecast": {
+  "pedts": "QRIFE",
+  "issuedTime": "2026-12-30T16:44:00Z",
+  "wfo": "SLC",
+  "timeZone": "MST7MDT",
+  "primaryName": "River Discharge",
+  "primaryUnits": "kcfs",
+  "secondaryName": "Stage",
+  "secondaryUnits": "ft",
+  "data": [
+   {
+    "validTime": "2026-12-30T13:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T14:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T15:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T16:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T17:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T18:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T19:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T20:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T21:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T22:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-30T23:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T00:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T01:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T02:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T03:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T04:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T05:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T06:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T07:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T08:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T09:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T10:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T11:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T12:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T13:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.021,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T14:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T15:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T16:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T17:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T18:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T19:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T20:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T21:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T22:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2026-12-31T23:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T00:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T01:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T02:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T03:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T04:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T05:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T06:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T07:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T08:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T09:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T10:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T11:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   },
+   {
+    "validTime": "2027-01-01T12:00:00Z",
+    "generatedTime": "2026-12-30T16:54:22Z",
+    "primary": 0.02,
+    "secondary": 0.5
+   }
+  ]
+ }
+}
